@@ -14,5 +14,5 @@ GitHub repo:
 * `study_id` for reports
 * `dicom_id` for images
 
-Each patient can have 1 or more associated radiological studies. 
-Each study folder contains 1 or more images and 1 free-text report. Associated meta-data includes patient ID, study ID, date and time of the study, and the examination name.
+- Each patient can have 1 or more associated radiological studies. 
+- Each study folder contains 1 or more images and 1 free-text report. Associated meta-data includes patient ID, study ID, date and time of the study, and the examination name.
