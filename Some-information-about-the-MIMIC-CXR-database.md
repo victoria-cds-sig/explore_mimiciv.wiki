@@ -17,3 +17,5 @@ GitHub repo:
 Each patient can have 1 or more associated radiological studies. 
 
 Each study folder contains 1 or more images and 1 free-text report. Associated meta-data includes patient ID, study ID, date and time of the study, and the examination name.
+
+Reports have a maximum of two segments: an optional addendum, and the body of the report. According to the authors, headers, administrative and clinical information were removed.
